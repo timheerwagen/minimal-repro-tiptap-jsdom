@@ -1,0 +1,17 @@
+{
+  "name": "minimal-repro-tiptap-jsdom",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --import ./setup.mjs --import tsx --test ./**/*.test.ts"
+  },
+  "devDependencies": {
+    "@tiptap/html": "^3.4.2",
+    "global-jsdom": "^26.0.0",
+    "tsx": "^4.20.5"
+  },
+  "dependencies": {
+    "@types/node": "^24.4.0"
+  }
+}
